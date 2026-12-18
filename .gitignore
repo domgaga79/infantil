@@ -1,0 +1,12 @@
+.env
+.env.*
+*.log
+*.sql
+*.zip
+*.csv
+uploads/
+storage/
+backups/
+vendor/
+node_modules/
+config.php
