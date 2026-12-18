@@ -6,7 +6,7 @@ Personalizacao de tema para comercio eletronico desenvolvida pela Bacuri Digital
 
 - OpenCart 3.0.3.3
 - PHP
-- Twig
+- Templates PHP legados (`.tpl`)
 - HTML, CSS e JavaScript
 
 ## Tema
@@ -19,7 +19,7 @@ https://infantil.bacuridigital.com
 
 ## Escopo
 
-Este repositorio contem a personalizacao do tema, nao uma instalacao completa do OpenCart.
+Este repositorio contem a personalizacao do tema, nao uma instalacao completa do OpenCart. A instalacao original usa OpenCart 3.0.3.3, mas os templates legados .tpl requerem verificacao de compatibilidade antes do uso em uma nova loja.
 
 Imagens comerciais, credenciais e dados de clientes nao foram incluidos.
 
