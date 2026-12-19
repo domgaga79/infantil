@@ -1,28 +1,27 @@
-# Bacuri Kids - Infantil
+# Bacuri Kids — Infantil
 
-Personalizacao de tema para comercio eletronico desenvolvida pela Bacuri Digital.
+Personalização de tema para comércio eletrônico, desenvolvida por Iuri Abreu Garcia — Bacuri Digital.
+
+**Endereço cadastrado:** https://infantil.bacuridigital.com
 
 ## Tecnologias
 
-- OpenCart 3.0.3.3
-- PHP
-- Templates PHP legados (`.tpl`)
+- OpenCart 3.0.3.3 (instalação de origem)
+- PHP e templates legados `.tpl`
 - HTML, CSS e JavaScript
 
-## Tema
+## Componentes publicados
 
-Tema default_novo personalizado por Iuri Abreu Garcia.
+- `catalog/view/theme/default_novo/stylesheet/` — estilos do tema.
+- `catalog/view/theme/default_novo/template/` — templates de conta, catálogo, produtos, checkout e módulos.
+- `LICENSE` — licença original preservada.
 
-## Site
+## Instalação e compatibilidade
 
-https://infantil.bacuridigital.com
+A publicação contém apenas a personalização do tema `default_novo`, e não uma instalação completa do OpenCart. Os templates legados `.tpl` exigem revisão de compatibilidade com a versão do OpenCart antes da instalação. Imagens comerciais e dados de clientes não acompanham a importação.
 
-## Escopo
+Verifique as licenças dos componentes de terceiros antes de reutilizá-los. Não instale diretamente em uma loja em produção sem backup e testes em ambiente separado.
 
-Este repositorio contem a personalizacao do tema, nao uma instalacao completa do OpenCart. A instalacao original usa OpenCart 3.0.3.3, mas os templates legados .tpl requerem verificacao de compatibilidade antes do uso em uma nova loja.
+## Portfólio
 
-Imagens comerciais, credenciais e dados de clientes nao foram incluidos.
-
-## Licenca
-
-Licenca original do OpenCart preservada no arquivo LICENSE.
+[Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas) · [Perfil do desenvolvedor](https://github.com/domgaga79)
