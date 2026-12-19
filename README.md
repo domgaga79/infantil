@@ -1,5 +1,8 @@
 # Bacuri Kids — Infantil
 
+[![Validação CI](https://github.com/domgaga79/infantil/actions/workflows/theme-lint.yml/badge.svg)](https://github.com/domgaga79/infantil/actions/workflows/theme-lint.yml)
+
+
 Personalização de tema para comércio eletrônico, desenvolvida por Iuri Abreu Garcia — Bacuri Digital.
 
 **Endereço cadastrado:** https://infantil.bacuridigital.com
@@ -25,3 +28,7 @@ Verifique as licenças dos componentes de terceiros antes de reutilizá-los. Nã
 ## Portfólio
 
 [Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas) · [Perfil do desenvolvedor](https://github.com/domgaga79)
+
+## Validação automatizada
+
+Verifica sintaxe PHP 8.4 dos templates PHP legados (.tpl) e arquivos .php. Não executa o OpenCart nem comprova compatibilidade com o motor de templates ou instalação completa. [Acompanhar execução](https://github.com/domgaga79/infantil/actions/workflows/theme-lint.yml).

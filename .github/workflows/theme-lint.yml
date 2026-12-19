@@ -1,0 +1,23 @@
+name: Tema OpenCart - sintaxe
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          coverage: none
+      - name: Validar sintaxe PHP dos templates legados
+        run: |
+          set -euo pipefail
+          git ls-files -z -- '*.tpl' '*.php' | xargs -0 -r -n 1 php -d short_open_tag=1 -l
